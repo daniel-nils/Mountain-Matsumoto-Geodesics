@@ -29,9 +29,9 @@ BASE_SELECTION_SEED = 48
 Z_SCALE = 2
 
 SHOW_BASE_LABELS = True
-SHOW_DESCENT_PATHS = True    # Rose: Matsumoto sommet -> base
-SHOW_ASCENT_PATHS = True      # Violet: Matsumoto base -> sommet
-SHOW_EUCLIDEAN_PATHS = True   # Bleu: Euclidien sommet -> base
+SHOW_DESCENT_PATHS = True    # Magenta: Matsumoto sommet -> base
+SHOW_ASCENT_PATHS = True      # Jaune: Matsumoto base -> sommet
+SHOW_EUCLIDEAN_PATHS = True   # Bleu
 
 
 def main():

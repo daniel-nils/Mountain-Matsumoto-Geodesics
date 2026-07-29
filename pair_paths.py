@@ -23,19 +23,15 @@ from paths_core import (
 )
 
 
-POINT_A_IDX = 35700
-POINT_B_IDX = 58712
-OMEGA = np.array([0.0, 0.0, 1])
+POINT_A_IDX = 121471
+POINT_B_IDX = 63024
+OMEGA = np.array([0.0, 0.0, 2])
 Z_SCALE = 2
 
 SHOW_POINT_LABELS = False
-SHOW_UPHILL_PATH = True      # Rouge: point bas -> point haut
-SHOW_DOWNHILL_PATH = True    # Vert: point haut -> point bas
+SHOW_UPHILL_PATH = True      # Magenta: point bas -> point haut
+SHOW_DOWNHILL_PATH = False    # Jaune: point haut -> point bas
 SHOW_EUCLIDEAN_PATH = True   # Bleu
-
-# Idx de bases intéressantes: 121471 [-0.48225802 -0.4394274  -0.05458197], 
-# 691 [ 0.50132626  0.49083572 -0.02473197], 63024 [-0.07600727  0.01809282  0.32491803] 
-# 130191 [-0.46210862 -0.50746662 -0.08197596], 66840 [-0.43915715 -0.01272467  0.02582404]
 
 
 def main():

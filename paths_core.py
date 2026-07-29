@@ -10,11 +10,11 @@ from trimesh.visual.texture import SimpleMaterial, TextureVisuals
 
 ROOT_DIR = Path(__file__).resolve().parent
 DATA_DIR = ROOT_DIR / "Data"
-FILENAME = DATA_DIR / "Neouvielle.stl"
+FILENAME = DATA_DIR / "Mount Fuji.stl"
 FUJI_TEXTURE_FILE = DATA_DIR / "Mount Fuji map.jpg"
 MESH_VISUAL_STYLE = "texture"  # "altitude", "plain", or "texture", for Mount Fuji only
-UPHILL_COLOR = (255, 0, 0, 255)
-DOWNHILL_COLOR = (0, 255, 0, 255)
+UPHILL_COLOR = (255, 0, 100, 255)
+DOWNHILL_COLOR = (255, 255, 0, 255)
 EUCLIDEAN_COLOR = (0, 0, 255, 255)
 GRAPH_HOPS = 3
 

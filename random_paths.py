@@ -30,9 +30,9 @@ OMEGA = np.array([0.0, 0.0, 0.5])
 Z_SCALE = 1
 
 SHOW_POINT_LABELS = True
-SHOW_UPHILL_PATHS = False      # Violet: point bas -> point haut
-SHOW_DOWNHILL_PATHS = False    # Rose: point haut -> point bas
-SHOW_EUCLIDEAN_PATHS = True   # Bleu: premier point -> second point
+SHOW_UPHILL_PATHS = False      # Magenta: point bas -> point haut
+SHOW_DOWNHILL_PATHS = False    # Jaune: point haut -> point bas
+SHOW_EUCLIDEAN_PATHS = True   # Bleu
 
 
 def main():
